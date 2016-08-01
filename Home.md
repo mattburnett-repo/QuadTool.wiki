@@ -2,9 +2,9 @@ The QuadTool is a portable quadraphonic sound projection/synthesis system, desig
 
 There are three parts to it:
 
-    Band
-    External Audio
-    XY Panning with loop
+*     Band
+*     External Audio
+*     XY Panning with loop
 
 The **Band** part is the synthesis part. It uses rapidly-generated frequency band-delimited sine tone clusters to define a set of basic spatial patterns in the quad listening space. This is an interesting way to synthesize sound with location as a core component of the sound.
 
