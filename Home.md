@@ -12,4 +12,4 @@ The **External Audio** part uses the same basic spatial patterns as the Band par
 
 The **XY Panning with loop** part works with external audio also, but allows for free-form spatial patterns to be defined and used. It also has the ability to record incoming audio and play it back as a loop during performance. The loop audio can be saved as a file for use elsewhere.
 
-Currently the QuadTool is controlled via OSC from an iPad using an interface built with [Lemur](https://liine.net/en/products/lemur/).
+Currently the QuadTool is built using [SuperCollider](http://supercollider.github.io/) and is controlled via OSC from an iPad using an interface built with [Lemur](https://liine.net/en/products/lemur/).
