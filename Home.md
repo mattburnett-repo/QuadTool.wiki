@@ -15,7 +15,7 @@ The **XY Panning with loop** part works with external audio also, but allows for
 The quad space can be "played" with the QuadTool by recording combinations of control parameter changes into what are called "Gestures". A few examples of Gestures are: 
 
 * Spinning a sound around a room
-* Making a "shape" of sound motion, such as a triangle
+* Making a static shape, such as a triangle, in the quad listening area
 * Pulsing sounds from different directions to create an immersive field of sound 
 
 Currently the QuadTool is built using [SuperCollider](http://supercollider.github.io/) and is controlled via OSC from an iPad using an interface built with [Lemur](https://liine.net/en/products/lemur/).
