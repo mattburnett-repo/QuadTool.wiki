@@ -17,5 +17,6 @@ The quad space can be "played" with the QuadTool by recording combinations of co
 * Spinning a sound around a room
 * Making a static shape, such as a triangle, in the quad listening area
 * Pulsing sounds from different directions to create an immersive field of sound 
+* Isolating different sound sources within the quad space
 
 Currently the QuadTool is built using [SuperCollider](http://supercollider.github.io/) and is controlled via OSC from an iPad using an interface built with [Lemur](https://liine.net/en/products/lemur/).
