@@ -1,4 +1,4 @@
-The QuadTool is a portable and practical quadraphonic sound projection/synthesis system, intended for quadraphonic projection at venues and events where a large multi-channel speaker configuration is not practical or possible.
+The QuadTool is a portable and practical quadraphonic sound projection/synthesis system, providing quadraphonic projection capability at venues and events where a large multi-channel speaker configuration is not practical or possible.
 
 There are three parts to the QuadTool:
 
