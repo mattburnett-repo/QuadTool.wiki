@@ -10,7 +10,7 @@ The **Band** part is the synthesis part. It uses rapidly-generated frequency ban
 
 The **External Audio** part uses the same basic spatial patterns as the Band part, but instead uses sounds created outside of the QuadTool. Some example sound sources can be recordings, microphones, synthesizers, or anything that can be connected through an audio interface to the QuadTool.
 
-The **XY Panning with loop** part works with external audio also, but allows for free-form spatial patterns to be defined and used. It also has the ability to record incoming audio and play it back as a loop during performance. The loop audio can be saved as a file for use elsewhere.
+The **XY Panning with loop** part works with external audio also, but allows for free-form spatial patterns to be defined and used. It also has the ability to record incoming audio and play it back as a loop during performance. The loop audio can be saved and recalled as a file for use elsewhere.
 
 The quad space can be "played" with the QuadTool by recording combinations of control parameter changes into what are called "Gestures". A few examples of Gestures are: 
 
