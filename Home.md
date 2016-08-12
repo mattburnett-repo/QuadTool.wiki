@@ -22,3 +22,5 @@ The quad space can be "played" with the QuadTool by recording combinations of co
 In future versions I would like to enhance the functionality for tone generation and azimuth pattern modulation. I'd also like to make the relevant OSC events available to an external system such as a video synthesizer or projection system.
 
 Currently the QuadTool is built using [SuperCollider](http://supercollider.github.io/) and is controlled via OSC from an iPad using an interface built with [Lemur](https://liine.net/en/products/lemur/).
+
+Here is a [screencap](https://github.com/mattburnettmusic/QuadTool/blob/master/multi_8_screencap.png) of a configuration of the QuadTool controller.
